@@ -9,6 +9,7 @@ AgentClinic will be built using a modern, reliable, and performant stack based o
   - **Styling:** Vanilla CSS (focused on modern browser compatibility and rich aesthetics)
 - **Backend:** Node.js with Express
   - **Language:** TypeScript
+- **Testing:** Vitest (validation and verification)
 - **Database:** SQLite (chosen for its portability and suitability for the project's scale)
 - **State Management:** React Context or Redux Toolkit (if complexity warrants)
 
